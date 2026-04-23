@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-serif: "Noto Serif JP", "Cormorant Garamond", Georgia, serif;
+    --font-sans: "Noto Sans JP", Inter, system-ui, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .ring-glow {
+    box-shadow: 0 0 40px rgba(201, 168, 76, 0.3), 0 0 80px rgba(201, 168, 76, 0.1);
+  }
+
+  .ring-glow-indigo {
+    box-shadow: 0 0 60px rgba(26, 31, 60, 0.8), 0 0 120px rgba(201, 168, 76, 0.2);
+  }
+}

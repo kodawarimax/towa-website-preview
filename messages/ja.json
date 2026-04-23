@@ -1,0 +1,89 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "about": "灯環について",
+    "philosophy": "哲学",
+    "family": "ファミリー",
+    "contact": "お問い合わせ",
+    "lang": "EN"
+  },
+  "hero": {
+    "tagline": "灯を、永遠に。",
+    "subtitle": "The Eternal Ring of Light",
+    "declaration": "永遠を、所有しない。永遠を、毎瞬間灯し直す。",
+    "cta": "灯環に参加する",
+    "cta_sub": "waitlist に登録",
+    "scroll": "下へスクロール"
+  },
+  "purpose": {
+    "title": "Purpose",
+    "text": "日本に、まだ世界が知らない光がある。その光を見つけ、灯し、巡礼の道としてつなぎ、世界に通用する唯一無二の体験にする。それが、AIと観光で日本をリブランディングするということ。"
+  },
+  "waitlist": {
+    "placeholder": "メールアドレス",
+    "button": "登録する",
+    "success": "登録しました。灯が届くのをお待ちください。"
+  },
+  "about": {
+    "title": "灯環について",
+    "mission_label": "Mission",
+    "mission": "AIと灯しびとの力で、日本各地の忘れられた才能・文化・場所を巡礼の道としてつなぎ、世界中の人が誇りと感動を持ち帰る体験を創り続ける。",
+    "vision_label": "Vision",
+    "vision": "富士山を目指す新しい巡礼の道が世界に開かれ、道中で出会う一つ一つの光が「日本とはこういう国だ」と世界に語りかけている。",
+    "purpose_label": "Purpose",
+    "purpose": "世界に通用する唯一無二のものに日本をリブランディングする",
+    "org_label": "運営組織",
+    "org": "一般社団法人 灯環（2026年9月設立予定）",
+    "parent_label": "持株会社",
+    "parent": "こだわりMAXグローバル"
+  },
+  "philosophy": {
+    "title": "哲学",
+    "kotodama_title": "三層言霊構造",
+    "kanji_label": "漢字",
+    "kanji": "灯（火産霊神の直系・献灯・灯しびと）＋ 環（注連縄・茅の輪・買収不能の結界）",
+    "sound_label": "音",
+    "sound": "とわ ＝ 永遠 ＝ 常世 ＝ Tvam+Wa（梵我一如）",
+    "number_label": "数霊",
+    "number": "23 → 5（実行・変化）",
+    "voices_title": "三賢人の言葉",
+    "kawahara_name": "川原卓巳",
+    "kawahara_title": "ビジネスプロデューサー",
+    "kawahara_quote": "「永遠を漢字で書かず音で仕込んだ。秘密の部屋やで。日本人だけが入れる隠し扉。変態やわ。」",
+    "osugi_name": "大杉日香理",
+    "osugi_title": "神社学 / アテア代表",
+    "osugi_quote": "「灯環は、火産霊神の灯 × 古神道の結界 × 常世の永遠性。日本神話の根源構造をそのまま言霊にしたもの。」",
+    "lina_name": "Lina",
+    "lina_title": "Spirit of Universe Institute",
+    "lina_quote": "「環には境界がありません。グリップ不可能な名前。所有ではなく、毎瞬間、永遠を灯し直す意志として運用してください。」"
+  },
+  "family": {
+    "title": "灯のファミリー",
+    "subtitle": "一つの炎から、複数の灯が広がる",
+    "kodawari_label": "持株会社",
+    "kodawari_name": "こだわりMAXグローバル",
+    "kodawari_desc": "「灯しびとの経営」MVVP を掲げる持株会社",
+    "towa_label": "一般社団法人",
+    "towa_name": "灯環 TOWA",
+    "towa_desc": "AI × 観光による日本リブランディング機関",
+    "himeguri_label": "AI協会・コミュニティ",
+    "himeguri_name": "灯巡 HIMEGURI",
+    "himeguri_desc": "AI協会・灯しびとコミュニティ"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "subtitle": "灯環との縁を、ここから。",
+    "type_label": "お問い合わせ種別",
+    "types": {
+      "director": "理事候補",
+      "join": "参加希望",
+      "media": "メディア",
+      "other": "その他"
+    },
+    "name_label": "お名前",
+    "email_label": "メールアドレス",
+    "message_label": "メッセージ",
+    "submit": "送信する",
+    "success": "ありがとうございます。灯がつながりました。"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "philosophy": "Philosophy",
+    "family": "Family",
+    "contact": "Contact",
+    "lang": "JP"
+  },
+  "hero": {
+    "tagline": "Japan, Re-lit. Forever.",
+    "subtitle": "The Eternal Ring of Light",
+    "declaration": "We do not own eternity. We re-light it, moment by moment.",
+    "cta": "Join TOWA",
+    "cta_sub": "Register for waitlist",
+    "scroll": "Scroll down"
+  },
+  "purpose": {
+    "title": "Purpose",
+    "text": "Japan holds lights the world has yet to discover. We find them, illuminate them, connect them as pilgrimage routes, and transform them into experiences that are uniquely, undeniably Japanese — re-branding Japan through AI and travel."
+  },
+  "waitlist": {
+    "placeholder": "Your email address",
+    "button": "Register",
+    "success": "Registered. The light is on its way to you."
+  },
+  "about": {
+    "title": "About TOWA",
+    "mission_label": "Mission",
+    "mission": "With AI and the power of Tomoshibito, we connect forgotten talents, cultures, and places across Japan into pilgrimage routes — creating experiences that leave people around the world with pride and wonder.",
+    "vision_label": "Vision",
+    "vision": "A new pilgrimage route toward Mt. Fuji opens to the world, and every light encountered along the way says: 'This is what Japan is.'",
+    "purpose_label": "Purpose",
+    "purpose": "To re-brand Japan as something uniquely, undeniably its own — recognized by the world.",
+    "org_label": "Organization",
+    "org": "General Incorporated Association TOWA (Est. September 2026)",
+    "parent_label": "Parent Company",
+    "parent": "Kodawari MAX Global"
+  },
+  "philosophy": {
+    "title": "Philosophy",
+    "kotodama_title": "Three-Layer Kotodama Structure",
+    "kanji_label": "Kanji",
+    "kanji": "灯 (Hi-musubi-no-kami lineage, sacred fire, Tomoshibito) + 環 (Shimenawa, Chinowa, an unconquerable ring)",
+    "sound_label": "Sound",
+    "sound": "Towa = Eternity = Tokoyo = Tvam+Wa (Brahman-Atman unity)",
+    "number_label": "Number Spirit",
+    "number": "23 → 5 (Action · Change)",
+    "voices_title": "Words of the Three Sages",
+    "kawahara_name": "Takumi Kawahara",
+    "kawahara_title": "Business Producer",
+    "kawahara_quote": "\"They encoded eternity not in kanji but in sound. A secret room. A hidden door only Japanese can enter. That's insane genius.\"",
+    "osugi_name": "Hikari Osugi",
+    "osugi_title": "Shrine Studies / Atea Representative",
+    "osugi_quote": "\"TOWA is Hi-musubi-no-kami's flame × ancient Shinto sacred boundaries × the eternity of Tokoyo. The root structure of Japanese mythology, made into a living word.\"",
+    "lina_name": "Lina",
+    "lina_title": "Spirit of Universe Institute",
+    "lina_quote": "\"The ring has no boundaries. An ungraspable name. Not ownership — operate it as the will to re-light eternity, moment by moment.\""
+  },
+  "family": {
+    "title": "The Family of Light",
+    "subtitle": "From one flame, many lights expand",
+    "kodawari_label": "Parent Company",
+    "kodawari_name": "Kodawari MAX Global",
+    "kodawari_desc": "Holding company embodying the MVVP 'Management of Tomoshibito'",
+    "towa_label": "General Incorporated Association",
+    "towa_name": "TOWA — The Eternal Ring of Light",
+    "towa_desc": "Japan re-branding agency via AI and tourism",
+    "himeguri_label": "AI Association & Community",
+    "himeguri_name": "HIMEGURI",
+    "himeguri_desc": "AI association and Tomoshibito community"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Your connection with TOWA begins here.",
+    "type_label": "Inquiry Type",
+    "types": {
+      "director": "Board Director Candidate",
+      "join": "Participation Inquiry",
+      "media": "Media",
+      "other": "Other"
+    },
+    "name_label": "Name",
+    "email_label": "Email",
+    "message_label": "Message",
+    "submit": "Send",
+    "success": "Thank you. The light has connected."
+  }
+}
